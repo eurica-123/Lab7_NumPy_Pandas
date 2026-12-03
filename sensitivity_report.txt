@@ -1,0 +1,18 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+Student: Dela Cruz (TUPM-26-XXXXX)
+Random Seed: 26
+Selected Features: Feature_117, Feature_205, Feature_275, Feature_309, Feature_497
+Bootstrap Repetitions: 260 (stratified by outcome, with replacement)
+Strategies: A = available-case analysis; B = full-dataset median imputation
+Largest Change in Mean Difference: 0.2470 (Feature_275)
+Features with Changed Difference Sign: 0 []
+Features with Changed Ranking: 2 ['Feature_275', 'Feature_497']
+Features whose 95% CI zero-exclusion changed: 0 []
+Reproducibility Verified: True
+
+Interpretation:
+- The direction of the Fail-minus-Pass difference is the same under both strategies.
+- Feature rankings shift between strategies, so ranking conclusions are method-sensitive.
+- Median imputation pulls missing values toward the center, which can shrink variability and
+  narrow confidence intervals relative to available-case analysis.
+- Conclusions should be reported only if they hold under both strategies.
